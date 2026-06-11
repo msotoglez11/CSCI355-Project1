@@ -124,7 +124,7 @@ Images: portrait photo, project screenshots, YouTube thumbnails, school logos. I
 
 
 
-**12. Design inspirations:**  
+12. Design inspirations
 - https://queensknights.com/sports/mens-soccer/roster/miguel-soto-gonzalez/4836
 - https://www.realmadrid.com/en-US  - My favorite soccer team
 - https://www.cdvillanuevadelacanada.com/ -My hometown soccer team from Spain
@@ -172,12 +172,12 @@ Contact (action)
 
 Each page is independently accessible via the nav bar, but the homepage also links directly to About, Projects, and Contact, so a visitor who lands on Home can reach any key section in one click.
 
----
+
 
 Visual Design — Wireframes
 
 Home Page
-```
+
 ┌─────────────────────────────────────────────────────────┐
 │  MIGUEL SOTO GONZALEZ.          Home About Projects ... │   sticky nav
 ├─────────────────────────────────────────────────────────┤
@@ -291,15 +291,13 @@ About Page
 
 Technical Overview
 
-| Concern | Approach |
-|---|---|
-| Languages | HTML5, CSS3, Vanilla JavaScript (ES6+) |
+
+| Languages | HTML5, CSS3, Vanilla JavaScript  |
 | Fonts | Google Fonts — Poppins (400, 600, 700, 800) |
 | Hosting | GitHub Pages |
 | CSS Architecture | Single shared stylesheet (`styles.css`) |
-| JavaScript | Single script file (`script.js`), no frameworks or libraries |
+| JavaScript | Single script file (`script.js`)|
 | Images | Local files (jpg, png) |
-| Form backend | Dummy (front-end only) — can be upgraded to Formspree/EmailJS |
 | Version control | Git / GitHub |
 
 **File structure:**
@@ -324,21 +322,22 @@ project1/
 └── yt-link2.jpg
 
 
-## External Resources
+ External Resources
 
 
 | Google Fonts — Poppins | https://fonts.google.com/specimen/Poppins | Site-wide typography |
 | GitHub Pages Docs | https://docs.github.com/en/pages | Hosting |
 | MDN Web Docs | https://developer.mozilla.org | HTML/CSS/JS reference |
-| Brittany Chiang Portfolio | https://brittanychiang.com | Design inspiration |
-| Josh Comeau Portfolio | https://www.joshwcomeau.com | Design inspiration |
+Design Inspiration|
+https://queensknights.com/sports/mens-soccer/roster/miguel-soto-gonzalez/4836
+- https://www.realmadrid.com/en-US  - My favorite soccer team
+- https://www.cdvillanuevadelacanada.com/ -My hometown soccer team from Spain
 
 
 
-## Timeline / Project Milestones
+ Timeline / Project Milestones
 
-| Milestone | Description | Status |
-|---|---|---|
+
 | 1. Planning | Answer all design doc questions, sketch wireframes, get inspirations|  Complete |
 | 2. HTML Structure | Build all 5 pages with semantic HTML |  Complete |
 | 3. CSS Styling | Full stylesheet — layout, typography, color, cards |  Complete |
@@ -346,5 +345,5 @@ project1/
 | 5. Projects Page | Full project cards with descriptions and tags |  Complete |
 | 6. Contact Form | Form layout and validation JS |  Complete |
 | 7. Interactivity | Animations, error states, success banner, form | Complete 
-| 8. Responsiveness | Media queries for mobile breakpoints | 🔄 In Progress |
-| 9. GitHub Pages | Deploy and verify live site | ⬜ Pending |
+| 8. Responsiveness | Media queries for mobile breakpoints | not complete
+| 9. GitHub Pages | Deploy and verify live site | Not completed
