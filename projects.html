@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Projects Page"
+        content="About Miguel Soto Gonzalez's projects both personal and academic.">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+        <!--this is needed so I can use the poppins font style from google, defined weights that I have used in the project-->
+    <title>Projects | Miguel Soto Gonzalez</title>
+</head>
+
+<body>
+    <!--the header is the same for every html page, sticky so when scrolling down
+    you still have access to nav links, left hand side is the logo with my full name and right hand
+    side is the nav links-->
+    <header>
+        <div class="nav-container" >
+            <a href="./index.html" class="nav-logo">MIGUEL SOTO GONZALEZ<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./projects.html" class="active">Projects</a></li>
+                    <li><a href="./athlete.html">Athlete</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+    <main>
+
+        <!-- The first section made to highlight the tone of this page- My Projects -->
+        <section class="projects-hero">
+            <div class="container" style="text-align: center;">
+                <h1>My Projects</h1>
+                <p>A collection of academic work across databases, software engineering, and web development.</p>
+            </div>
+        </section>
+
+        <!-- Next we have a larger projects-grid where more information is described
+         in the text. Very similar to the preview grid with the skill tags as well, but the 
+         github links are onl different in the sense it says github, still same hover animation-->
+        <section class="projects-section">
+            <div class="container">
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <img src="./mysql.png" alt="Database Project" class="project-img" alt="MYSQL logo">
+                        <div class="project-body">
+                            <span class="project-type">Database Project</span>
+                            <h3>Database Management System</h3>
+                            <p>This project was based on the needs of 3 main stakeholders: 1. Those who know
+                                how to write SQL, 2.Those who are seeking answers on some databse, 3. Those who would
+                                like come up with the
+                                problem statements for Type 1 to type the query. This application is done through Java
+                                where it connects to a remote
+                                MYSQL server hosted by my AWS EC2 account and as mentioned previously, depending on the
+                                type of stakeholder
+                                the app will allow to add sql queries, check sql queries and provide the answers to
+                                them.Furthermore,
+                                it was done so there is some form of error checking in the query submission.</p>
+                            <div class="project-tags">
+                                <span class="tag purple">SQL</span>
+                                <span class="tag purple">MySQL</span>
+                                <span class="tag blue">ER Diagrams</span>
+                            </div>
+                            <a href="https://github.com/msotoglez11/CSCI331-project.git" class="project-link">View on GitHub </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <img src="./transfermarket.png" alt="Software Engineering Project" class="project-img" alt="GUI of TransferMarket app">
+                        <div class="project-body">
+                            <span class="project-type">Software Engineering</span>
+                            <h3>Software Engineering Project</h3>
+                            <p>Object-oriented application built with clean architecture, design patterns, and
+                                structured software development practices.
+                                This is another Java application that uses similar concept of connecting, but this time
+                                it connects
+                                to the website TransferMarket through URL. The application itself serves as a UI for
+                                Admin/User/Guest
+                                to log in, compare players, search players up and rate them as well as its own storage
+                                system through the
+                                the use of hashing.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag purple">Java</span>
+                                <span class="tag purple">OOP</span>
+                                <span class="tag blue">Design Patterns</span>
+                            </div>
+                            <a href="https://github.com/msotoglez11/CSCI370-proj.git" class="project-link">View on GitHub </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <img src="./KNICKS1.png" alt="Web Development Project" class="project-img" alt="Example of Knicks website made">
+                        <div class="project-body">
+                            <span class="project-type">Web Development</span>
+                            <h3>NY Knicks Website</h3>
+                            <p>In preparation for the midterm1 of CSCI355, and thanks to the great run the Knicks
+                                are on, I came up with the idea to commemorate the New York Knicks by creating a
+                                website that is all about them. I took inspiration of Queens College Athletic Page
+                                in terms of Roster, Schedule and News. However, this project is not yet fully functional
+                                as I had to take a step back to focus on this portfolio website.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag purple">HTML</span>
+                                <span class="tag purple">CSS</span>
+                                <span class="tag blue">JavaScript</span>
+                            </div>
+                            <a href="https://github.com/msotoglez11/Knicks-web.git" class="project-link">View on GitHub </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!--Next is footer which is same all throughout the html pages, very similar to the nav bar 
+    in the sense of the logo and links, but contrasted colors and also width is reduced to fit
+    the style of the main content-->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                MIGUEL SOTO GONZALEZ<span>.</span>
+            </div>
+            <div class="footer-links">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./athlete.html">Athlete</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

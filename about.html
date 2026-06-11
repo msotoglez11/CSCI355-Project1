@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="About page"
+        content="About Miguel Soto Gonzalez — CS graduate, student athlete, and ML enthusiast from Spain, raised in London, studying in New York.">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+        <!--this is needed so I can use the poppins font style from google, defined weights that I have used in the project-->
+    <title>About | Miguel Soto Gonzalez</title>
+</head>
+
+<body>
+    <!--the header is the same for every html page, sticky so when scrolling down
+    you still have access to nav links, left hand side is the logo with my full name and right hand
+    side is the nav links-->
+
+    <header>
+        <div class="nav-container">
+
+            <a href="./index.html" class="nav-logo">MIGUEL SOTO GONZALEZ<span>.</span></a>
+
+            <nav>
+
+                <ul class="nav-links">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html" class="active">About</a></li>
+                    <li><a href="./projects.html">Projects</a></li>
+                    <li><a href="./athlete.html">Athlete</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+    </header>
+
+    <main>
+
+
+        <section class="about">
+            <h1>About me</h1>
+            <p>A developer, an athlete, and a global citizen- shaped by three countries and driven
+                by one goal.</p>
+        </section>
+
+        <!-- First important section holds a big container with two div classes layed out in 
+         grid-column wise. First div needed for image and two button outlines for contact page link
+         and also for downloading of resume pdf, then second div is an introducation to myself and
+         what I felt important to share those that would view my portfolio-->
+
+        <section>
+
+            <div class="container">
+                <div class="about-content">
+
+                    <div class="about-photo">
+                        <div class="about-photo-box">
+                            <img src="./portait.jpg" alt="Portrait style picture of Miguel playing soccer">
+                        </div>
+                        <div style="margin-top:1.5rem;display:flex;flex-direction: column;
+                            gap: .75rem;">
+                            <a href="./contact.html" class="btn outline" style="text-align: center;">
+                                Get in Touch
+                            </a>
+                            <a href="./MIGUEL SOTO GONZALEZ_Resume.pdf" class="btn outline" style="text-align: center;">
+                                Download CV
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <h2>Hi, I'm Miguel</h2>
+                        <p> I am a Computer Science undergraduate at Queens College CUNY, and I am graduating this
+                            Summer 2026 with
+                            a cumulative GPA of 3.8. On top of being a student athlete, I enjoy spending my spare time
+                            reading
+                            books, watching shows or listening to music with friends. I have enjoyed all of the time I
+                            have
+                            spent here in NYC and I am hoping for even more fun, since the World Cup is just weeks away.
+                        </p>
+                        <p>Since a very early age I have had a passion that lies at problem-solving. I remember my first
+                            Computer Science
+                            class in secondary school in the UK, and how my curiosity rose up to the challenge of making
+                            a 'simple'
+                            dice-rolling game. Although, at the time this was very tough as I had no computer science
+                            experience
+                            , the hunger and passion that was within me led me to keep finding solutions to problems.
+                            Around 10 years later,
+                            I am now galaxies away from the kid I used to be, with so much more knowledge and experience
+                            with algoithms,
+                            data structures, but still the same passion to keep growing.
+                        </p>
+                        <p>As a student athlete competing at the highest level in the country, I feel so grateful for
+                            all the opportunities
+                            and all the experiences that are shaping me into the person I want to be. Soccer has taught
+                            me many things, not just on
+                            the field, but also off the field. It has taught me to never give up, that there is always a
+                            solution,
+                            and most importantly that together we are better than alone.
+                        </p>
+                        <p>Next up, I will be pursuing a Master's degree in Computer Science with specialization in
+                            Machine Learning. This has become a new-found curiosity
+                            of mine that had risen from: 1. My mother's experience with her Data Science Masters, and
+                            2.CSCI 325 where I first tasted
+                            and felt what Machine Learning is all about. I am beyond grateful to be continuing my
+                            academic career and with tons
+                            of hunger to explore more!
+                        </p>
+
+                        <div style="margin-top: 1.5rem; line-height: 1.8rem;">
+                            <span class="tag purple"> Born In Spain</span>
+                            <span class="tag blue">Raised in London</span>
+                            <span class="tag blue">Division II Athlete</span>
+                            <span class="tag purple">UNH Masters 2027</span>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Next section I tried implementing a timeline of my educational career, spaning all the way
+        back from early education in Spain-->
+        <section style="background: #c0bfc15e; margin-bottom: 0; padding-bottom: 2rem;">
+            <div class="container" style="margin-top:30px;padding-top:30px;">
+                <h2 class="sec2-title">Education</h2>
+
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2026-2027(Upcominging)</div>
+                        <div class="timeline-title">Masters of Science-Computer Science</div>
+                        <div class="timeline-desc">
+                            University of New Hampshire, Durham,NH,USA<br>
+                            Specialized Master's in Machine Learning & AI- Athletic Scholarship(Men's soccer)
+                        </div>
+                    </div>
+
+
+
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023-2025</div>
+                        <div class="timeline-title">Undergrad in Computer Sciene Bachelors</div>
+                        <div class="timeline-desc">
+                            Queens College CUNY, New York, Queens<br>
+                            3.8 GPA at Queens College and Student Athlete for Queen's men's soccer
+                        </div>
+                    </div>
+
+
+                    <div class="timeline-item">
+                        <div class="timeline-date">2019-2022</div>
+                        <div class="timeline-title">Secondary Education- GSCEs and International Baccaleurate</div>
+                        <div class="timeline-desc">
+                            St Bernard's Grammar School, Slough, England<br>
+                            SEK El Castillo, Villafranca del Castillo, Madrid, Spain<br>
+                            Specialized Master's in Machine Learning & AI- Athletic Scholarship(Men's soccer)
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-date">2004-2018</div>
+                        <div class="timeline-title">Early Education- Madrid & London</div>
+                        <div class="timeline-desc">
+                            Primary Education in Spain, Secondary Education in England<br>
+                            Specialized Master's in Machine Learning & AI- Athletic Scholarship(Men's soccer)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <!-- Last section is a larger skills section that is classified into its own category card
+         . Both the card and the skill tags are interactiv at hover so that it doesn't seem boring-->
+        <section class="skills-sec">
+            <div class="container">
+                <h2 class=secition-title>Skills & Techonologies</h2>
+                <p class="section-subtitle">Languages, tools, concepts and skills I have worked with and
+                    explored throughout my career
+                </p>
+
+                <div class="skills-categories">
+                    <div class="skills-category card">
+                        <h3>Programming Languages</h3>
+                        <div style="margin-top:1.5rem;line-height: 1.8rem;">
+                            <span class="tag purple">Python</span>
+                            <span class="tag purple">Java</span>
+                            <span class="tag blue">C++</span>
+                            <span class="tag purple">JavaScript</span>
+                            <span class="tag blue">Prolog</span>
+                            <span class="tag blue">Scheme</span>
+                        </div>
+                    </div>
+                    <div class="skills-category card">
+                        <h3>Web Technologies</h3>
+                        <div style="margin-top:1.5rem;line-height: 1.8rem;">
+                            <span class="tag purple">HTTML</span>
+                            <span class="tag purple">CSS</span>
+                            <span class="tag blue">JS</span>
+                            <span class="tag blue">Responsive Design</span>
+                            <span class="tag blue">Design Layout</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category card">
+                        <h3>Concepts & Paradigms</h3>
+                        <div style="margin-top:1.5rem;line-height: 1.8rem;">
+                            <span class="tag blue">OOP</span>
+                            <span class="tag blue">Data Structures</span>
+                            <span class="tag purple">Algorithms</span>
+                            <span class="tag purple">Machine Learning</span>
+                            <span class="tag blue">Database Design</span>
+                        </div>
+                    </div>
+                    <div class="skills-category card">
+                        <h3>Tools & other</h3>
+                        <div style="margin-top:1.5rem;line-height: 1.8rem;">
+                            <span class="tag purple">Git</span>
+                            <span class="tag purple">VS Code</span>
+                            <span class="tag blue">Github</span>
+                            <span class="tag blue">MYSQL</span>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+    </main>
+    <!--Next is footer which is same all throughout the html pages, very similar to the nav bar 
+    in the sense of the logo and links, but contrasted colors and also width is reduced to fit
+    the style of the main content-->
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                MIGUEL SOTO GONZALEZ<span>.</span>
+            </div>
+            <div class="footer-links">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./athlete.html">Athlete</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

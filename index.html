@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="index" content="Index page of the portfolio of Miguel Soto Gonzalez-Queens College Graduate">
+    <link rel="stylesheet" href="./styles.css"><!--css for design and layout-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
+    <!--this is needed so I can use the poppins font style from google, 
+    defined weights that I have used in the project-->
+
+
+
+    <title>Miguel Soto Gonzalez- Portfolio</title>
+</head>
+
+<body>
+
+
+    <!--the header is the same for every html page, sticky so when scrolling down
+    you still have access to nav links, left hand side is the logo with my full name and right hand
+    side is the nav links-->
+    <header>
+        <div class="nav-container">
+
+            <a href="./index.html" class="nav-logo">MIGUEL SOTO GONZALEZ<span>.</span></a>
+
+            <nav>
+
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="./projects.html">Projects</a></li>
+                    <li><a href="./athlete.html">Athlete</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+    </header>
+
+    <!--after header I have the main, which I have planned to be 4 different sections:
+    - short summary
+    -skills bar
+    - a layout grid with extra links to other pages
+    - another laout grid with preview for projects that also have links
+    First is the short summary which is split into two divs, one with text
+    and buttons at the bottom, and the right div which is needed for first image
+    that would be seen by user-->
+
+    <main>
+        <section class="sec1">
+            <div class="sec1-container">
+
+                <div class="sec1-text">
+                    <p class="Greeting">Hello, I'm Miguel Soto Gonzalez and this is my portfolio Website</p>
+                    <h1 class="name">MIGUEL SOTO<br> GONZALEZ</h1>
+                    <p class="role"><strong>CS Graduate and Student Athlete, pursuing a specialized Masters on
+                            Machine Learning</strong><br>
+                        Queens College -> University Of New Hampshire<br>
+                        Queens college men's soccer -> University of New Hampshire men's soccer
+                    </p>
+                    <div class="buttons">
+                        <a class="btn outline" href="./projects.html">View My Projects</a>
+                        <a class="btn outline" href="./contact.html">Contact me</a>
+                    </div>
+                </div>
+
+                <div class="sec1-visual">
+                    <div class="portrait">
+                        <img class="portrait" src="portait.jpg" alt="Action picture of Miguel Soto Gonzalez">
+                    </div>
+                </div>
+
+
+        </section>
+
+
+        <!--Next is the skills bar, inside skills, I have a container- skills-items which 
+        holds spans due to it being an inline no need for extra grid layout-->
+
+        <div class="skills">
+            <div class="skills-items">
+                <span class="label">Python</span>
+                <span class="label">Java</span>
+                <span class="label">C++</span>
+                <span class="label">OOP</span>
+                <span class="label">JavaScript</span>
+                <span class="label">HTML & CSS</span>
+                <span class="label">Machine Learning</span>
+                <span class="label">SQL</span>
+                <span class="label">Prolog</span>
+                <span class="label">Scheme</span>
+            </div>
+        </div>
+
+        <!--Next is the preview section with links to about and athlete pages. An original container
+        holds the preview-grid which holds the two different cards in column direction which is 
+        designed through the css.-->
+        <section>
+            <div class="container">
+                <h2 class="section-title">A little about me...</h2>
+                <p class="section-subtitle">More than just a student- an athlete and a lifelong
+                    learner
+                </p>
+
+                <div class="preview-grid">
+
+                    <div class="preview-card">
+                        <div class="img-container"><img class="spain" src="./spain.jpg" alt="Scenaric picture of Spain's town landscape"></div>
+                        <h3>International Background</h3>
+                        <p>Born in Spain, raised in London, now finishing education in the USA.
+                            My diverse background shapes how I approach situations- with adaptability, resilience
+                            and a global perspective.
+                        </p>
+                        <br>
+                        <a href="./about.html" class="btn outline" class="preview-links">Learn more</a>
+                    </div>
+
+                    <div class="preview-card">
+                        <div class="img-container"><img class="sports1" src="./sports1.jpg" alt="Another action picture"></div>
+                        <h3>Student Athlete</h3>
+                        <p>On top of pursuing academic excellence and challenging myself to venture
+                            in to this field, I have spent 2 years on the Queens College Division 2 men's soccer team.
+                            Now pursuing my Master's at University of New Hampshire thanks to the athletic scholarship
+                            to compete at
+                            Division 1 men's soccer.
+                        </p>
+                        <br>
+                        <a href="athlete.html" class="btn outline" class="preview-links">Learn more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--To end main, there is the Projects-preview-grid which is very similar to the 
+        previous grid, just now there are three cards in the grid with different design and 
+        also different link designs. Before we used the btn outline which fills at hover
+        and now we have the project link that underlines at hover-->
+
+        <section>
+            <div class="container">
+                <h2>Some Projects</h2>
+                <p>A selection of some of my academic and personal work across different areas of my computer science
+                    endavours</p>
+
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <img class="mysql" src="mysql.png" alt="MYSQL logo">
+                        <h3>Database Management System</h3>
+                        <p>A full database management Java application that involves schema design, SQL queries and data
+                            management.
+                            Demonstrates understanding of relational databases and data organization, with hopes to make
+                            it automatic with the
+                            application of AI.
+                        </p>
+                        <div class>
+                            <span class="tag purple">SQL</span>
+                            <span class="tag blue">Database Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="./projects.html" class="project-link">View Details</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img class="CSCI370" src="./transfermarket.png" alt="example of 370 Project GUI">
+                        <h3>Software Engineering Project</h3>
+                        <p> A three phase software engineering project, donw through java, where system connects to
+                            Transfermarket through URL and stores its own
+                            database of players which can be controlled through the admin. Allows three different types
+                            of users: Admin, User and Guest.
+                        </p>
+                        <div class>
+                            <span class="tag purple">Java</span>
+                            <span class="tag blue">OOP</span>
+                            <span class="tag purple">Proper commenting</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="./projects.html" class="project-link">View Details</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img class="CSCI355" src="./KNICKS1.png" alt="Example of Knicks website made">
+                        <h3>Web Development Practive</h3>
+                        <p> A quick web development personal project due to the great run the New York Knicks are at
+                            right now that inspired
+                            to make a website in their commemoration.
+                        </p>
+                        <div class>
+                            <span class="tag purple">HTML</span>
+                            <span class="tag blue">CS</span>
+                            <span class="tag purple">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="./projects.html" class="project-link">View Details</a>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+                <div style="text-align:center;margin-top:2.5rem"><!--text-align center
+                     is needed to put it in the middel-->
+                    <a href="./projects.html" class="btn primary" class="view-all-btn">See All Projects</a>
+                </div>
+            </div>
+
+
+        </section>
+
+
+
+
+
+
+    </main>
+    <!--Next is footer which is same all throughout the html pages, very similar to the nav bar 
+    in the sense of the logo and links, but contrasted colors and also width is reduced to fit
+    the style of the main content-->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                MIGUEL SOTO GONZALEZ<span>.</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="./index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./athlete.html">Athlete</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>

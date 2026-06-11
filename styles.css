@@ -1,0 +1,1120 @@
+/*font*/
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* general classes so that I don't need to type it for every other class*/
+a {
+    text-decoration: none;
+    color: inherit;
+}
+/* making sure if use of unordered lists we don't want list-styles*/
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+/*container setting the width of the main body*/
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* buttons*/
+/* base button style that is used by .primary and .outline*/
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 400;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.primary {
+    background-color: #66498F;
+    color: white
+}
+
+.outline {
+    background: transparent;
+    color: #66498F;
+    border-color: #66498F;
+}
+/* hover animarion for the outline btn*/
+.outline:hover {
+    background: #66498F;
+    color: white;
+
+}
+
+.label {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid white;
+    background: #a76ad85e;
+    color: white;
+
+}
+/*Base tag chip that is used for project and about pages*/
+.tag {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.purple {
+    background: #f0ebf7;
+    color: #66498F;
+    border: 1px solid #0c07115e
+}
+
+.purple:hover {
+    background: #66498F;
+    color: #ffffff;
+}
+
+.blue {
+    background: #e8f4f9;
+    color: #4a7a9b;
+    border: 1px solid #181845;
+}
+
+.blue:hover {
+    background: #2e2e90;
+    color: white;
+}
+/*hover animations for both blue and purple tags*/
+
+
+
+
+
+
+
+
+
+/* sticky header that stays visible whilst scrolling, inspiration from the 
+Queen's mens soccer page*/
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #ffffff;
+    border-bottom: 3px solid #66498F;
+    /*box shadow?*/
+}
+
+.nav-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+.nav-logo {
+    font-size: 2rem;
+    color: #66498F;
+    text-decoration: none;
+}
+
+.nav-logo span {
+    color: black
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #6b7280;
+    border-bottom: 2px solid transparent;
+    /*make the underline invisible, unless being hovered on 
+    or actve*/
+}
+
+.nav-links a:hover {
+    color: #66498F;
+    border-bottom: 2px solid #66498F;
+}
+
+.nav-links .active {
+    color: #66498F;
+    border-bottom: 2px solid #66498F;
+
+}
+
+.sec1 {
+    display: flex;
+    align-items: center;
+    padding: 4rem 2rem;
+}
+/*two column layout, text on the left, portrait on the right*/
+.sec1-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.Greeting {
+    font-size: 1rem;
+    color: #66498F;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.75rem;
+}
+
+.name {
+    font-size: 1000;
+    font-weight: 600;
+    color: #1a1a2e;
+    border-radius: 2px;
+    margin-top: 0.5rem;
+}
+
+.role {
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+.role strong {
+    color: #1a1a2e;
+
+}
+
+.buttons {
+    display: flex;
+    gap: 4rem;
+}
+
+.sec1-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portrait {
+    width: 500px;
+    height: auto;
+    border-radius: 50%;
+    border: 6px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/*skills*/
+.skills {
+    background: #66498F;
+    padding: 2rem;
+}
+
+.skills-items {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.skills-items label {
+    background: #2f59935e;
+    color: white;
+    border: 1px solid #2f59935e;
+    font-size: 0.8rem;
+    padding: 4px 12px;
+}
+
+
+/* A little about me*/
+/*Two column preview grid on the index page*/
+.preview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+
+
+.preview-card:hover {
+    transform: translateY(-4px);
+   
+    border-color: #66498F;
+
+}
+
+.img-container {
+    padding: 30px 300px 30px 30px;
+}
+
+.spain {
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+
+}
+
+.sports1 {
+    height: 200px;
+    width: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+.preview-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.preview-card h3 {
+    color: #66498F;
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+}
+
+.preview-card p {
+    padding: 0.9rem;
+}
+
+.preview-card a {
+    margin-top: auto;
+    align-self: center;
+    margin-bottom: 50px;
+}
+
+/*Project-grid that is a three column grid. The repeat can also just be 1fr 1fr 1fr*/
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    width: 100%;
+}
+
+/*hover animarion for cover seem to lift up*/
+
+.project-card:hover {
+    transform: translateY(-5px);
+    
+    border-color: #66498F;
+}
+
+.CSCI355 {
+    height: 100px;
+    width: 150px;
+    border-radius: 15px;
+}
+
+.CSCI370 {
+    height: 100px;
+    width: 150px;
+    border-radius: 15px;
+}
+
+.mysql {
+    height: 100px;
+    width: 150px;
+    border-radius: 15px;
+}
+
+.project-card h3 {
+    color: #66498F;
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+}
+
+
+
+.project-card .project-link {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: auto;
+
+
+}
+
+
+
+.project-link:hover {
+    color: #4a3570;
+    text-decoration: underline;
+}
+
+section {
+    padding-bottom: 4rem;
+}
+
+/*footer*/
+footer {
+    margin-top: 0;
+    width: 100%;
+    background: #5a148c;
+    color: #ffffff;
+    padding: 5rem;
+
+}
+
+.footer-container {
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.footer-logo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.footer-logo span {
+    color: #4a7a9b
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.footer-links a {
+    color: #ffffff;
+    
+}
+
+.footer-links a:hover {
+    color: #63b2e7;
+    text-decoration: underline;
+    transform: translateY(-8px);
+}
+
+/*about.html*/
+.about {
+    background: #c0bfc15e;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.about h1 {
+    color: #66498F;
+    margin-bottom: 0.5rem;
+
+}
+
+.about p {
+    font-size: 1.1rem;
+    margin-bottom: 0 auto;
+}
+
+.about-photo-box img {
+    height: 150px;
+    width: auto;
+    border-radius: 15px;
+}
+
+.about-photo {
+    position: sticky;
+    top: 90px;
+}
+
+/*two column layout with photo on the left and then the bio text on the right*/
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: start;
+    margin-top: 1rem;
+}
+
+.timeline {
+    margin-top: 1rem;
+    border-left: 3px solid #63b2e7;
+    padding-left: 1.5rem;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 2rem;
+    ;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-date {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #66498F;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+
+
+}
+
+.timeline-title {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.timeline-desc {
+    font-size: 0.85rem;
+    color: #3f3f3f;
+
+}
+
+.skills-sec {
+    background: #e7def7;
+    margin-top: 0;
+    padding-top: 3rem;
+}
+/*column layout split in three which is why there is three then one at the bottom*/
+.skills-categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.skills-categories h3 {
+    color: #66498F;
+    font-size: 1rem;
+    text-transform: uppercase;
+
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #5a148c;
+    border-radius: 15px;
+    padding: 2rem;
+    
+
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #2e2e90;
+}
+
+/*athlete*/
+.tag {
+    color: #ffffff;
+    background: #714cb7;
+    border: 2px solid #1f0d41;
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 18px;
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+
+.athlete1 {
+    background: #7734a6;
+    color: white;
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+.athlete1 h1 {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.athlete1 p {
+    color: white;
+    font-size: 1.1rem;
+
+}
+
+
+
+/* Career Section */
+.career-section {
+    background: #e8f4f9;
+    padding: 5rem 2rem;
+}
+
+.career-section h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #66498F;
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.02em;
+}
+
+.career-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #4a7a9b;
+    border-radius: 2px;
+    margin-top: 8px;
+}
+
+.career-section p {
+    color: #6b7280;
+    font-size: 1rem;
+    margin-top: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+/*career card with purple left bolder to make it look savy*/
+.career-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #66498F;
+}
+
+.career-card.unh {
+    border-left-color: #4a7a9b;
+}
+
+.school-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: #f0ebf7;
+    color: #66498F;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 0.75rem;
+}
+
+.career-card.unh .school-badge {
+    background: #e8f4f9;
+    color: #4a7a9b;
+}
+
+.school-logo {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    display: block;
+    border-radius: 20px;
+}
+
+.career-card h3 {
+    color: #1a1a2e;
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+}
+
+
+
+.career-card p {
+    font-size: 0.9rem;
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* Stats Timeline */
+.stats-timeline-section {
+    background: #ffffff;
+    padding: 5rem 2rem;
+}
+
+.stats-timeline-section .section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #66498F;
+    margin-bottom: 0.4rem;
+}
+
+
+
+.stats-timeline-section .section-subtitle {
+    color: #6b7280;
+    font-size: 1rem;
+    margin-bottom: 3rem;
+    margin-top: 0.5rem;
+}
+/*this is the solid dark line representing time passing*/
+.stats-timeline {
+    position: relative;
+    padding-left: 2rem;
+    border-left: 4px solid #0c284d;
+}
+
+.stats-timeline-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+    padding-left: 2rem;
+}
+
+
+
+.timeline-year-badge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #66498F;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.6rem;
+}
+
+.stats-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border-left: 4px solid #66498F;
+}
+
+.stats-card.upcoming {
+    border-left-color: #4a7a9b;
+    background: #e8f4f9;
+}
+
+.stats-card-header {
+    margin-bottom: 1.25rem;
+}
+
+.stats-card-header h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 0.2rem;
+}
+
+.stats-league {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.stats-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 0.75rem 1.25rem;
+    text-align: center;
+    min-width: 70px;
+}
+
+.stat-num {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #66498F;
+    line-height: 1;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.72rem;
+    color: #6b7280;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 4px;
+}
+
+.stats-awards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.award-tag {
+    display: inline-block;
+    background: #f0ebf7;
+    color: #66498F;
+    border: 1px solid #ddd6ee;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.stats-upcoming-msg {
+    color: #4a7a9b;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.5rem 0;
+}
+
+/*HIGHLIGHTS SECTION*/
+.highlights-section {
+    background: #f8fafc;
+    padding: 5rem 2rem;
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.highlight-card {
+    text-decoration: none;
+    color: inherit;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    display: block;
+    
+}
+
+.highlight-card:hover {
+    transform: translateY(-4px);
+}
+
+.highlight-thumb img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.highlight-info {
+    padding: 1.25rem 1.5rem;
+}
+
+.highlight-season {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #66498F;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: #f0ebf7;
+    padding: 3px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.highlight-info h3 {
+    color: #1a1a2e;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.highlight-info p {
+    color: #6b7280;
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+/*projects*/
+/* Projects Page */
+.projects-hero {
+    background: #f0ebf7;
+    padding: 4rem 2rem;
+}
+
+.projects-hero h1 {
+    color: #66498F;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.projects-hero p {
+    color: #6b7280;
+    font-size: 1rem;
+}
+
+.projects-section {
+    background: #ffffff;
+    padding: 4rem 2rem;
+}
+
+
+
+.project-card {
+    padding:2rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+
+}
+
+.project-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.5rem;
+}
+
+.project-type {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #66498F;
+}
+
+.project-body h3 {
+    color: #1a1a2e;
+    font-size: 1rem;
+}
+
+.project-body p {
+    color: #6b7280;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.project-link {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #66498F;
+    text-decoration: none;
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/*contact*/
+
+
+.contact-section {
+    background: #f8fafc;
+    padding: 4rem 2rem;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+
+
+.form-sub {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #1a1a2e;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #1a1a2e;
+    background: #f8fafc;
+    outline: none;
+    resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #66498F;
+    background: #ffffff;
+}
+
+.contact-btn {
+    width: 100%;
+    padding: 14px;
+    background: #66498F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contact-info {
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.info-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.info-card h3 {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #66498F;
+    margin-bottom: 1rem;
+}
+
+.info-link {
+    display: block;
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    text-decoration: none;
+    color: inherit;
+    margin-bottom: 0.5rem;
+}
+
+.link-label {
+    font-size: 0.72rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.info-link p:last-child {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0;
+}
+
+.currently-text {
+    font-size: 0.875rem;
+    color: #374151;
+    line-height: 2;
+}
+
+
+/* error message slide-in animation */
+/*Error message is hidden by default until .show is added by the javascript*/
+.form-group .error-msg {
+    display: block;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    font-size: 0.78rem;
+    color: #ef4444;
+    margin-top: 0;
+    
+}
+/*JS adds .show to the .error-msg when a field fals validation*/
+.form-group .error-msg.show {
+    max-height: 40px;
+    opacity: 1;
+    margin-top: 0.3rem;
+}
+
+/* red border on invalid fields */
+.form-group input.input-error,
+.form-group textarea.input-error {
+    border-color: #ef4444;
+    background: #fff5f5;
+}
+
+/* success message after submission */
+.form-success {
+    display: none;
+    margin-top: 1rem;
+    padding: 12px 16px;
+    background: #ecfdf5;
+    border: 1px solid #6ee7b7;
+    border-radius: 8px;
+    color: #065f46;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+
+}
+
+
+
+/* button states */
+.contact-btn:hover {
+    background: #4a3570;
+    
+}
+/*makes it unclickable while sending*/
+.contact-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
